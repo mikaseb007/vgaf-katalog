@@ -37,6 +37,31 @@
           "version": "1.0.0"
         }
       ]
+    },
+    {
+      "id": "etsn-neuburg-airbase",
+      "name": "ETSN Neuburg Airbase",
+      "version": "3.3.1",
+      "url": "https://flightsim.to/addon/79750/etsn-neuburg-donau-airbase",
+      "sha256": "e427ac25a641a322182663146f5e6d8d1eef1fac1b0e2bd7ab2c657fc7e81053",
+      "groesse": 326502323,
+      "benoetigt": [],
+      "kategorie": "szenerie",
+      "selbstLaden": true,
+      "pakete": [
+        {
+          "ordner": "etsn-neuburg-aerial",
+          "version": "0.1.0"
+        },
+        {
+          "ordner": "etsn-neuburg-airport",
+          "version": "3.3.0"
+        },
+        {
+          "ordner": "etsn-neuburg-shelters",
+          "version": "0.1.0"
+        }
+      ]
     }
   ]
 }
