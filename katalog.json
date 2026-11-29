@@ -20,6 +20,23 @@
       "benoetigt": [],
       "kategorie": "livery",
       "selbstLaden": true
+    },
+    {
+      "id": "taktlwg71-livery-pack",
+      "name": "TaktLwG71 Livery Pack",
+      "version": "1.0",
+      "url": "https://flightsim.to/addon/101515/ife-eurofighter-taktlwg71-livery-pack",
+      "sha256": "96d86e7b6f065dedc329bb23cd16a1733d2955af0dd7158f749dc34a7fe26f0d",
+      "groesse": 494209524,
+      "benoetigt": [],
+      "kategorie": "livery",
+      "selbstLaden": true,
+      "pakete": [
+        {
+          "ordner": "TaktLwG71_LiveryPack",
+          "version": "1.0.0"
+        }
+      ]
     }
   ]
 }
