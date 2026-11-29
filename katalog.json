@@ -62,6 +62,22 @@
           "version": "0.1.0"
         }
       ]
+    },
+    {
+      "id": "taktlwg31-livery-pack",
+      "name": "TaktLwG31 Livery Pack",
+      "version": "1.0",
+      "url": "https://vgaf-dateien.mikaseb006.workers.dev/mods/taktlwg31-livery-pack/1.0/TaktLwG31_LiveryPack.zip",
+      "sha256": "2ac472c966910725d1b2e5d1639f49df82e3f8c0b718a73240586387d0281b63",
+      "groesse": 93552725,
+      "benoetigt": [],
+      "kategorie": "livery",
+      "pakete": [
+        {
+          "ordner": "TaktLwG31_LiveryPack",
+          "version": "1.0.0"
+        }
+      ]
     }
   ]
 }
