@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "mods": [
+    {
+      "id": "enhancement",
+      "name": "Typhoon Enhancement Mod",
+      "version": "1.37",
+      "url": "https://github.com/Verbal81/IFE-Typhoon-Enhancement-Downloads/releases/download/v1.37/Eurofighter.Typhoon.Enhancement.Mod.-.V1.37.-.USER.rar",
+      "sha256": "5da959a9e22efa5b1940eef304be3ddd8a6f8b87ed7ec224b15fd7f87f26f81a",
+      "groesse": 286002157,
+      "benoetigt": []
+    }
+  ]
+}
